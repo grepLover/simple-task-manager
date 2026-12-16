@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Task manager</title>
+  </head>
+  <body>
+    <header>
+      <h1>Simple Task Manager webapp</h1>
+      <form id="task-form">
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Enter your new task"
+          aria-label="New task input field"
+          required
+        />
+        <button id="task-submit-btn" type="submit" aria-label="Add task">
+          Add Task
+        </button>
+      </form>
+      <hr />
+    </header>
+    <main>
+      <ul id="task-list">
+        <li>
+          <span class="task-title">Test Sample title!</span>
+          <div class="task-actions">
+            <button>Complete</button>
+            <button>Edit</button>
+            <button>Remove</button>
+          </div>
+        </li>
+        <li>
+          <span class="task-title"
+            >Test Sample title!Test Sample title!Test Sample title!</span
+          >
+          <div class="task-actions">
+            <button>Complete</button>
+            <button>Edit</button>
+            <button>Remove</button>
+          </div>
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
