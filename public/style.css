@@ -38,10 +38,6 @@ hr {
   width: 35%;
 }
 
-#task-submit-btn {
-  cursor: pointer;
-}
-
 #task-list {
   display: flex;
   flex-direction: column;
@@ -71,4 +67,26 @@ hr {
   border-left: 1px solid gray;
   padding-left: 0.8rem;
   flex-shrink: 0;
+}
+
+.btn {
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0.2rem;
+}
+
+.btn-primary {
+  background-color: #0e2740;
+  color: white;
+  border: 1px solid #0e2740;
+}
+
+.btn-secondary {
+  background-color: lightblue;
+  color: #323a43;
+  border: 1px solid lightblue;
+}
+
+.incomplete-btn {
+  background-color: lightcoral;
 }
